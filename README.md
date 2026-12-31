@@ -1,6 +1,6 @@
 # Hi, I'm Oliver
 
-Welcome to my portfolio!
+Welcome to my portfolio! This is where I document my hands-on IT and Cybersecurity projects.
 
 ---
 
