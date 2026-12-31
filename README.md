@@ -4,7 +4,7 @@ Welcome to my portfolio! This is where I document my hands-on IT and Cybersecuri
 
 ---
 
-## IT Support & Administration (coming soon)
+## IT Support & Administration Portfolio (coming soon)
 
 ---
 
