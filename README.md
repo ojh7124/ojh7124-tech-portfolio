@@ -4,16 +4,19 @@ Welcome to my portfolio! This is where I document my hands-on IT and Cybersecuri
 
 ---
 
-## Portfolio
+## IT Support & Administration (coming soon)
+
+---
+
+## Cybersecurity Portfolio
+* **[1. Alert Triage and Investigation](./alert-triage-and-investigation/)**
+  * Triaged, investigated, and documented security alerts using Microsoft Sentinel and Jira.
 * **[1. Splunk Endpoint Investigations](./splunk-endpoint-investigations/)**
   * Conducted incident investigations using Splunk demonstrating threat hunting, log analysis, and artifact collection.
 * **[2. Splunk Detection Rules](./splunk-detection-rules/)**
-  * Engineered, deployed, configured, and validated custom detection rules in Splunk.
-* **[3. Alert Triage and Investigation](./alert-triage-and-investigation/)**
-  * Triaged, investigated, and documented security alerts using Microsoft Sentinel and Jira.
+  * Engineered, deployed, configured, and validated a custom detection rule in Splunk.
 * **[4. Phishing Analysis](./phishing-analysis/)**
   * Analysed real-world phishing emails, examining headers, URLs, and attachments to identify indicators of compromise.
-
 
 ---
 
