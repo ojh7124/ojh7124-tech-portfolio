@@ -12,6 +12,8 @@ Welcome to my portfolio! This is where I document my hands-on IT and Cybersecuri
 * **[3. Alert Triage and Investigation](./alert-triage-and-investigation/)**
   * Triaged, investigated, and documented security alerts using Microsoft Sentinel and Jira.
 * **[4. Phishing Analysis](./phishing-analysis/)**
+  * Analysed real-world phishing emails, examining headers, URLs, and attachments to identify indicators of compromise.
+
 
 ---
 
