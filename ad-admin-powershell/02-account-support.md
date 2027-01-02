@@ -6,6 +6,7 @@ Handle three common helpdesk requests for Sales users in Active Directory: a for
 
 **Environment:** DC-01 (Windows Server domain controller), Client-01 (Windows client), domain `corp.local`
 
+
 ## Ticket 1: Forgotten password
 
 **Request:** Tom Reed has forgotten his password and can't sign in.
@@ -18,11 +19,12 @@ Set-ADUser -Identity "treed" -ChangePasswordAtLogon $true
 
 `-Reset` sets a new password without needing the old one. Tom has to change it when he signs in, so only he knows his final password.
 
-![Password reset on DC-01](images/02-password-reset.png)
+<img width="1664" height="946" alt="Screenshot (99)" src="https://github.com/user-attachments/assets/d87e1c28-fc91-4215-84b9-ebac9491cbcf" />
 
 **Check:** signed in to Client-01 as `corp\treed` with the new password and was asked to change it.
 
-![Password change prompt](images/02-treed-sign-in.png)
+<img width="1664" height="996" alt="Screenshot (101)" src="https://github.com/user-attachments/assets/4870231f-8952-43de-8954-cb56617ec782" />
+
 
 ## Ticket 2: Locked account
 
@@ -60,6 +62,7 @@ Get-ADUser -Identity "nshah" -Properties LockedOut | Select-Object Name, LockedO
 ```
 
 ![Account unlocked](images/02-unlocked.png)
+
 
 ## Ticket 3: Leaver
 
