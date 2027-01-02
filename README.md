@@ -6,7 +6,6 @@ Welcome to my portfolio! This is where I document my hands-on IT and Cybersecuri
 
 ## IT Support & Administration Portfolio
 * **[1. Active Directory Administration with PowerShell](./ad-admin-powershell/)**
-* **[2. Account Support](./account-support/)**
 
 ---
 
