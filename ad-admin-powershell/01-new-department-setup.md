@@ -6,6 +6,7 @@ Set up a new Sales department in Active Directory with its own OU, security grou
 
 **Environment:** DC-01 (Windows Server domain controller), Client-01 (Windows client), domain `corp.local`
 
+
 ## Steps
 
 ### 1. Create the OU
