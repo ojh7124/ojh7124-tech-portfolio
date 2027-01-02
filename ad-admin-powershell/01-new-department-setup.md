@@ -1,4 +1,4 @@
-# Request01 - New Department Setup
+# Request 01 - New Department Setup
 
 ## Request
 
