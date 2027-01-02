@@ -61,12 +61,6 @@ Being in the Sales OU doesn't make a user a member of SG-Sales, so they have to 
 
 Signed in to Client-01 as `corp\treed` and was asked to change the password.
 
-![Client-01 sign-in](images/01-client-sign-in.png)
+<img width="1662" height="996" alt="Screenshot (97)" src="https://github.com/user-attachments/assets/16c41bf0-f351-4ff3-ba09-6351d9ffc5fe" />
 
-## Problem and Fix
-
-- **Problem:** `Get-ADOrganizationalUnit -Name "Sales"` failed with "A parameter cannot be found".
-- **Cause:** `-Name` is used to name a new OU with `New-ADOrganizationalUnit`. The `Get-` version doesn't have that parameter, so it needs a filter to search by name.
-- **Fix:** `Get-ADOrganizationalUnit -Filter 'Name -eq "Sales"'`
-
-![Parameter error](images/01-parameter-error.png)
+<img width="1662" height="948" alt="Screenshot (98)" src="https://github.com/user-attachments/assets/7f0923f0-63ee-4b62-afbd-a49654eda0c0" />
