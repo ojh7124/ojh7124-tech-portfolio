@@ -61,7 +61,7 @@ Unlock-ADAccount -Identity "nshah"
 Get-ADUser -Identity "nshah" -Properties LockedOut | Select-Object Name, LockedOut
 ```
 
-![Account unlocked](images/02-unlocked.png)
+<img width="1664" height="946" alt="Screenshot (104)" src="https://github.com/user-attachments/assets/862736b9-2e2a-41bc-b026-95837e0dcc2c" />
 
 
 ## Ticket 3: Leaver
