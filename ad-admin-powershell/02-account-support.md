@@ -85,11 +85,4 @@ Get-ADUser -Identity "jcole" -Properties MemberOf | Select-Object Name, Enabled,
 
 **Check:** tried to sign in to Client-01 as `corp\jcole` and was refused because the account is disabled.
 
-![Disabled account refused](images/02-jcole-refused.png)
-
-
-PS C:\WINDOWS\system32> New-ADOrganizationalUnit -Name "Leavers" -Path "DC=corp,DC=local"
->> Disable-ADAccount -Identity "jcole"
->> Remove-ADGroupMember -Identity "SG-Sales" -Members "jcole" -Confirm:$false
->> Get-ADUser -Identity "jcole" | Move-ADObject -TargetPath "OU=Leavers,DC=corp,DC=local"
-PS C:\WINDOWS\system32> Get-ADUser -Identity "jcole" -Properties MemberOf | Select-Object Name, Enabled, DistinguishedName, MemberOf
+<img width="1664" height="994" alt="Screenshot (107)" src="https://github.com/user-attachments/assets/f31b1f3e-2548-41b9-a039-6696931fb371" />
