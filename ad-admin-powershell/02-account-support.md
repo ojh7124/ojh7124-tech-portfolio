@@ -42,7 +42,7 @@ Confirmed the account was locked:
 Get-ADUser -Identity "nshah" -Properties LockedOut | Select-Object Name, LockedOut
 ```
 
-![Account locked](images/02-locked.png)
+<img width="1664" height="946" alt="Screenshot (102)" src="https://github.com/user-attachments/assets/dcce3ed4-150d-4c11-9a35-cf37a3f096de" />
 
 Found where the lockout came from:
 
@@ -52,7 +52,7 @@ Get-WinEvent -FilterHashtable @{LogName='Security'; Id=4740} -MaxEvents 1 | Form
 
 Event 4740 is logged when an account is locked. The "Caller Computer Name" field shows which computer the failed attempts came from. This is worth checking before unlocking, because the cause could be an old saved password or someone trying to guess it.
 
-![Event 4740](images/02-lockout-event.png)
+<img width="1664" height="946" alt="Screenshot (103)" src="https://github.com/user-attachments/assets/5e4fbef7-ab24-4ec7-943b-1333721be406" />
 
 Unlocked the account and checked it again:
 
