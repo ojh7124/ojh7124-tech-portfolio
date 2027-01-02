@@ -81,8 +81,15 @@ The account is disabled rather than deleted, so it can be restored if needed and
 Get-ADUser -Identity "jcole" -Properties MemberOf | Select-Object Name, Enabled, DistinguishedName, MemberOf
 ```
 
-![Leaver account disabled and moved](images/02-leaver.png)
+<img width="1662" height="946" alt="Screenshot (105)" src="https://github.com/user-attachments/assets/d0932a38-1dd9-4c50-9545-502ac9bb15bb" />
 
 **Check:** tried to sign in to Client-01 as `corp\jcole` and was refused because the account is disabled.
 
 ![Disabled account refused](images/02-jcole-refused.png)
+
+
+PS C:\WINDOWS\system32> New-ADOrganizationalUnit -Name "Leavers" -Path "DC=corp,DC=local"
+>> Disable-ADAccount -Identity "jcole"
+>> Remove-ADGroupMember -Identity "SG-Sales" -Members "jcole" -Confirm:$false
+>> Get-ADUser -Identity "jcole" | Move-ADObject -TargetPath "OU=Leavers,DC=corp,DC=local"
+PS C:\WINDOWS\system32> Get-ADUser -Identity "jcole" -Properties MemberOf | Select-Object Name, Enabled, DistinguishedName, MemberOf
