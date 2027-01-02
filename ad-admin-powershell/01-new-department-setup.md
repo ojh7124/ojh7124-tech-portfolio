@@ -27,7 +27,8 @@ New-ADGroup -Name "SG-Sales" -GroupScope Global -GroupCategory Security -Path "O
 
 The group controls what Sales staff can access. Permissions are given to the group once, rather than to each user separately.
 
-![SG-Sales group created](images/01-sg-sales.png)
+<img width="1664" height="946" alt="Creating-SG" src="https://github.com/user-attachments/assets/8b6349a3-7ac3-4d2c-870c-005f573d3621" />
+
 
 ### 3. Create the users
 
@@ -36,12 +37,14 @@ $password = Read-Host "Starting password" -AsSecureString
 
 New-ADUser -Name "Tom Reed" -GivenName "Tom" -Surname "Reed" -SamAccountName "treed" -UserPrincipalName "treed@corp.local" -Department "Sales" -Path "OU=Sales,DC=corp,DC=local" -AccountPassword $password -ChangePasswordAtLogon $true -Enabled $true
 ```
+<img width="1664" height="946" alt="Starting-Password" src="https://github.com/user-attachments/assets/c2463ac3-4a51-4752-b390-6d655488b15f" />
 
 Repeated for `nshah` and `jcole`.
 
 `Read-Host -AsSecureString` keeps the password out of the command and the screenshots. Each user has to change it when they first sign in, so nobody else knows their final password. New accounts are disabled by default, so `-Enabled $true` turns them on.
 
-![Sales users created](images/01-sales-users.png)
+<img width="1664" height="946" alt="Create-Users" src="https://github.com/user-attachments/assets/535be86e-5d38-495e-9e54-7a0677be2767" />
+
 
 ### 4. Add the users to the group
 
@@ -51,7 +54,8 @@ Add-ADGroupMember -Identity "SG-Sales" -Members "treed","nshah","jcole"
 
 Being in the Sales OU doesn't make a user a member of SG-Sales, so they have to be added separately. The OU is where the account is stored, and the group decides what it can access.
 
-![SG-Sales members](images/01-group-members.png)
+<img width="1664" height="946" alt="add-to-group" src="https://github.com/user-attachments/assets/66961b26-608d-4376-9905-abad9d2dcefc" />
+
 
 ## Check
 
