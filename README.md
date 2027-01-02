@@ -12,7 +12,7 @@ Welcome to my portfolio! This is where I document my hands-on IT and Cybersecuri
 ## Cybersecurity Portfolio
 * **[1. Alert Triage and Investigation](./alert-triage-and-investigation/)**
   * Triaged, investigated, and documented security alerts using Microsoft Sentinel and Jira.
-* **[1. Splunk Endpoint Investigations](./splunk-endpoint-investigations/)**
+* **[2. Splunk Endpoint Investigations](./splunk-endpoint-investigations/)**
   * Conducted incident investigations using Splunk demonstrating threat hunting, log analysis, and artifact collection.
 * **[2. Splunk Detection Rules](./splunk-detection-rules/)**
   * Engineered, deployed, configured, and validated custom detection rules in Splunk.
